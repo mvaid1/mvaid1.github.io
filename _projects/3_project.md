@@ -4,7 +4,7 @@ title: JMessage
 description: Encrypted Messaging System with Security Analysis This project implements an end-to-end encrypted messaging system using ECDH, ChaCha20, and ECDSA. It also demonstrates a padding oracle attack, showcasing both secure system design and vulnerability exploitation techniques.
 img: /assets/img/book_covers/Imessage.jpg
 redirect: https://github.com/mvaid1/Jmessage_crypto
-importance: 2
+importance: 3
 category: work
 ---
 

@@ -4,7 +4,7 @@ title: Block-Chain based Ransomware
 description:  This project explores the concept of blockchain-based ransomware using smart contracts, aiming to introduce a degree of automation and fair exchange to the ransomware process. The proposed solution leverages the Ethereum blockchain and smart contracts to create a decentralized and transparent ransomware system. 
 img : /assets/img/book_covers/Ransomware.jpg
 redirect: https://github.com/mvaid1/Ransomware_Escrow_Service
-importance: 1
+importance: 2
 category: work
 ---
 

@@ -36,3 +36,58 @@ of one-way functions.},
   website={https://eprint.iacr.org/2025/2210}
 }
 
+@article{rowhammeringMceliceMQOMFAEST2026,
+  title={Rowhammering Beyond Lattices: End-to-End Key Recovery Attacks on Classic McEliece, MQOM, and FAEST},
+  author={Diao,and Yerukhimovich, Arkady Chengsong and Vaid, Mohit and Dang, Thinh and Genkin, Daniel and Nelson, Alexander and Yerukhimovich, Arkady  },
+  journal={In Submission S & P},
+  year={2026},
+  abstract={As Post-Quantum Cryptography (PQC) standardization matures, evaluating 
+  implementation security against physical side-channel and fault injection threats 
+  is critical for real-world deployment. While prior Rowhammer research in PQC has 
+  concentrated almost exclusively on lattice-based primitives, this work demonstrates 
+  that microarchitectural memory vulnerabilities also broadly threaten non-lattice paradigms. 
+
+  In this paper we present the first end-to-end Rowhammer key recovery attacks against three 
+  prominent non-lattice NIST candidates: Classic McEliece (code-based KEM), 
+  MQOM (multivariate quadratic DSA), and FAEST (symmetric/VOLE-in-the-Head DSA). 
+  By combining precision page frame cache grooming, microarchitectural flushing and fencing controls, 
+  and tailored memory/instruction profiling, our pipeline reliably induces targeted data and instruction bit flips. 
+  This enables high-probability key recovery across multi-megabyte key footprints, instruction execution paths, 
+  and ephemeral seed trees on commercial platforms. Our results demonstrate that non-lattice PQC schemes 
+  require unified hardware-algorithmic countermeasures to guarantee physical security, and that schemes 
+  cannot rely solely on ECC protection.},
+}
+
+@article{unrestrictedIPFE2026,
+  title={Unrestricted Single Key Inner Product Functional Encryption},
+  author={ Vaid, Mohit },
+  journal={Unpublished},
+  year={2026},
+  abstract={Inner-product functional encryption (IPFE) allows the holder of a
+functional key for a vector x to learn the inner product
+ <a,x>  from an encryption of a, and nothing
+else about a. Many IPFE schemes recover the result by solving a
+discrete logarithm, and therefore only support inner products that lie in
+a small range. An unrestricted IPFE removes this limitation and
+recovers <a,x> mod p for arbitrary vectors
+over Zp, where p is a large prime.
+
+In this work, we construct unrestricted IPFE from affine functional
+encryption AffFE$, in which a ciphertext encrypts (a, b), a key is
+issued for x, and decryption reveals only a.x + b mod p. Given
+$\AffFE$, we obtain IPFE by encrypting each (a_i, b_i) separately, where
+the $b_i$ are random subject to $\sum_i b_i = 0 mod p$, so that the
+decrypted values sum to $\langle \veca, \vecx \rangle$. We give two
+instantiations in the secret-key, single-key setting: $\BitIPFE$, a simple
+construction based on bit decomposition and symmetric encryption, and
+$\GarbIPFE$, which builds on the recent arithmetic garbling techniques of
+Heath et al. We implement both and compare them with the class-group-based
+scheme of Castagnos, Laguillaumie, and Tucker (ASIACRYPT 2018), which
+constructs IPFE directly. In our Rust implementations, for a $128$-bit prime and vectors of length
+$10$, $\BitIPFE$ evaluates in about $0.35$\,ms and $\GarbIPFE$ in about
+$38$\,ms, compared to about $82$\,ms for the class-group-based scheme. Both
+of our schemes also encrypt faster, while the class-group-based scheme has
+faster key generation and supports public-key encryption and many
+functional keys.},
+  html={https://github.com/mvaid1/Unrestricted-Inner-Product-FE/blob/main/Unrestricted_IPFE.pdf}
+}
