@@ -388,6 +388,9 @@ ninja.data = [{
           section: "News",},{id: "news-started-as-graduate-teaching-assistant-for-csci-1311-discrete-structures-i",
           title: 'Started as Graduate Teaching Assistant for CSCI 1311 Discrete Structures-I',
           description: "",
+          section: "News",},{id: "news-research-visit-at-university-of-massachusetts-amherst-ma-under-adam-o-neill",
+          title: 'Research Visit at University of Massachusetts Amherst, MA under  Adam O’Neill',
+          description: "",
           section: "News",},{id: "projects-real-time-proctoring-application",
           title: 'Real-time Proctoring Application',
           description: "A Python-based online proctoring application that monitors facial behavior in real-time to detect potential cheating during online interviews and exams. It uses screen capture mechanism and hence can be applied to any video conferencing application",
@@ -403,6 +406,11 @@ ninja.data = [{
           description: "Encrypted Messaging System with Security Analysis This project implements an end-to-end encrypted messaging system using ECDH, ChaCha20, and ECDSA. It also demonstrates a padding oracle attack, showcasing both secure system design and vulnerability exploitation techniques.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/3_project/";
+            },},{id: "projects-unrestricted-ipfe",
+          title: 'Unrestricted IPFE',
+          description: "This project builds unrestricted schemes, which work modulo a large prime with no limit on the size of the result, from affine functional encryption. It includes Rust prototypes of two secret-key, one-time constructions, one based on bit decomposition and one on recent arithmetic garbling techniques, and compares them with a public-key scheme based on class groups.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/4_project/";
             },},{
         id: 'social-email',
         title: 'email',
